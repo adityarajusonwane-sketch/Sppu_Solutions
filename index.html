@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPPU Solutions | Premium Engineering Study Portal</title>
+  
+  <meta name="description" content="Official SPPU Solutions. Providing premium notes, paper solutions, and micro-materials for SPPU engineering students.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading" id="loading">
+    <div class="loader"></div>
+  </div>
+  <script>
+    // Inline fallback: hide loading overlay after 2s in case external JS doesn't run
+    setTimeout(() => {
+      try {
+        const l = document.getElementById('loading');
+        if (l) l.classList.add('hidden');
+      } catch (e) {
+        /* ignore */
+      }
+    }, 2000);
+  </script>
+
+  <!-- Premium Header -->
+  <header>
+    <div class="header-container">
+      <a href="index.html" class="brand">
+        <img src="logo.png" alt="SPPU Solutions Logo" class="logo-img">
+        <span class="brand-name">SPPU Solutions</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="offers.html" class="nav-link">Special Offers</a>
+        <a href="https://chat.whatsapp.com/JlQQuKTWQao6PzNnJD1CUq?mode=gi_t" target="_blank" class="nav-link group-link">WhatsApp Group</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-Screen Hero -->
+    <section class="hero">
+      <div class="hero-background">
+        <img src="hero.png" alt="Hero Background" class="hero-image">
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Start your preparation now with <br>
+          <span class="hero-highlight">SPPU PYQ Solutions & Handwritten Notes</span>
+        </h1>
+        <p class="hero-subtitle">Your one-stop destination for high-quality SPPU paper solutions, handwritten notes, and examination success guides.</p>
+        
+        <div class="search-group">
+          <input type="text" id="subject-search" class="search-input" placeholder="Search your subject (e.g. Advanced Java)...">
+          <button class="search-btn" onclick="app.searchSubject()">Search Subject</button>
+        </div>
+
+        <div class="hero-actions">
+          <a href="offers.html" class="btn btn-primary btn-special-offer btn-special-highlight">
+            <span class="btn-text">View Bundle Offers</span>
+          </a>
+          <a href="#insem-notes" class="btn btn-insem-inline">
+            <span class="insem-badge-inline">NEW</span>
+            <span class="btn-text">INSEM Notes</span>
+          </a>
+          <a href="https://chat.whatsapp.com/JlQQuKTWQao6PzNnJD1CUq?mode=gi_t" target="_blank" class="btn" style="background: #25d366; color: white; border: none; font-weight: 700; border-radius: 50px; padding: 0.8rem 2rem; font-size: 1rem; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);">Click for free notes and updates</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features section removed -->
+
+    <!-- Subject Library -->
+    <section class="library-section" id="library">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2 style="font-size: 3rem; font-weight: 800;">Subject Library</h2>
+        <p style="color: var(--text-dim); font-size: 1.2rem;">Select individual subjects for premium notes.</p>
+      </div>
+      
+      <div id="subject-list" class="subject-grid">
+        <!-- Subjects injected by JS -->
+      </div>
+    </section>
+
+    <!-- INSEM Notes Section -->
+    <section class="insem-notes-section" id="insem-notes">
+      <div style="text-align: center; margin-bottom: 4rem;">
+        <h2 style="font-size: 3rem; font-weight: 800;">INSEM Comprehensive Notes</h2>
+        <p style="color: var(--text-dim); font-size: 1.2rem;">Premium handwritten notes for competitive exam preparation.</p>
+      </div>
+
+      <!-- Individual Subjects Grid -->
+      <div style="margin-bottom: 4rem;">
+        <h3 style="font-size: 1.5rem; margin-bottom: 2rem; text-align: center;">Individual Subjects</h3>
+        <div class="insem-subjects-grid">
+          <div class="insem-subject-card">
+            <div class="subject-icon">📱</div>
+            <h4>Modern IOT</h4>
+            <p class="subject-description">Advanced IoT concepts and applications</p>
+            <div class="subject-price">₹39/-</div>
+            <button class="btn btn-primary" style="width: 100%; padding: 0.8rem 1.5rem; border-radius: 12px; font-weight: 600; margin-top: 1rem;" onclick="app.buyOnWhatsApp('INSEM: Modern IOT Notes', 39, 'Individual Subject')">Buy Now</button>
+          </div>
+
+          <div class="insem-subject-card">
+            <div class="subject-icon">🔧</div>
+            <h4>Electronic Product Development</h4>
+            <p class="subject-description">Product design and development principles</p>
+            <div class="subject-price">₹39/-</div>
+            <button class="btn btn-primary" style="width: 100%; padding: 0.8rem 1.5rem; border-radius: 12px; font-weight: 600; margin-top: 1rem;" onclick="app.buyOnWhatsApp('INSEM: Electronic Product Development Notes', 39, 'Individual Subject')">Buy Now</button>
+          </div>
+
+          <div class="insem-subject-card">
+            <div class="subject-icon">☁️</div>
+            <h4>Cloud Computing</h4>
+            <p class="subject-description">Cloud platforms and distributed systems</p>
+            <div class="subject-price">₹39/-</div>
+            <button class="btn btn-primary" style="width: 100%; padding: 0.8rem 1.5rem; border-radius: 12px; font-weight: 600; margin-top: 1rem;" onclick="app.buyOnWhatsApp('INSEM: Cloud Computing Notes', 39, 'Individual Subject')">Buy Now</button>
+          </div>
+
+          <div class="insem-subject-card">
+            <div class="subject-icon">🧠</div>
+            <h4>Deep Learning</h4>
+            <p class="subject-description">Neural networks and AI fundamentals</p>
+            <div class="subject-price">₹39/-</div>
+            <button class="btn btn-primary" style="width: 100%; padding: 0.8rem 1.5rem; border-radius: 12px; font-weight: 600; margin-top: 1rem;" onclick="app.buyOnWhatsApp('INSEM: Deep Learning Notes', 39, 'Individual Subject')">Buy Now</button>
+          </div>
+
+          <div class="insem-subject-card">
+            <div class="subject-icon">🔌</div>
+            <h4>RMT</h4>
+            <p class="subject-description">Real-time and modular technologies</p>
+            <div class="subject-price">₹39/-</div>
+            <button class="btn btn-primary" style="width: 100%; padding: 0.8rem 1.5rem; border-radius: 12px; font-weight: 600; margin-top: 1rem;" onclick="app.buyOnWhatsApp('INSEM: RMT Notes', 39, 'Individual Subject')">Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Combined Package Card -->
+      <div style="display: flex; justify-content: center; margin-top: 4rem;">
+        <div class="package-card" style="border-color: var(--secondary); max-width: 600px; width: 100%;">
+          <div class="savings-badge" style="background: var(--secondary);">SAVE ₹66</div>
+          <h2 style="color: var(--secondary);">All Subjects Combined Pack</h2>
+          <p style="color: var(--text-dim); margin-bottom: 2rem;">Complete INSEM notes for all 5 subjects in one ultimate package.</p>
+          
+          <ul class="package-features">
+            <li>✓ Modern IOT Comprehensive Notes</li>
+            <li>✓ Electronic Product Development Guide</li>
+            <li>✓ Cloud Computing Fundamentals</li>
+            <li>✓ Deep Learning Theory & Applications</li>
+            <li>✓ RMT Complete Coverage</li>
+            <li>✓ Priority Support & Updates</li>
+          </ul>
+
+          <div class="package-pricing">
+            <span class="price-old">₹195</span>
+            <span class="price-new" style="color: var(--secondary);">₹129</span>
+            <p style="color: var(--secondary); font-weight: 700; margin-bottom: 2rem;">Complete INSEM Pack</p>
+            <button class="btn btn-primary" style="width: 100%; justify-content: center; padding: 1.2rem 2rem; font-size: 1.1rem; font-weight: 600; border-radius: 12px; letter-spacing: 0.5px; background: linear-gradient(to right, var(--secondary), #e8942f); box-shadow: 0 8px 20px rgba(245, 158, 11, 0.3); transition: all 0.3s ease; border: 2px solid var(--secondary);" onclick="app.buyOnWhatsApp('INSEM: All 5 Subjects Combined Pack', 129, 'Complete Package')" onmouseover="this.style.transform='translateY(-3px)'; this.style.boxShadow='0 12px 30px rgba(245, 158, 11, 0.5)'" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 8px 20px rgba(245, 158, 11, 0.3)'">
+              Get Complete Pack
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="faq-item">
+            <h3>How do I purchase study materials?</h3>
+            <p>Contact us on WhatsApp with your subject requirements. We'll guide you through the payment and delivery process.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Are the notes handwritten?</h3>
+            <p>Yes, all our notes are carefully handwritten by subject experts to ensure clarity and better understanding.</p>
+          </div>
+          <div class="faq-item">
+            <h3>Do you provide solutions for all PYQs?</h3>
+            <p>We provide verified solutions for previous year questions, important questions, and passing guarantee sets.</p>
+          </div>
+          <div class="faq-item">
+            <h3>What's the difference between Notes and Micro Solutions?</h3>
+            <p>Full Notes include comprehensive handwritten notes and PYQ solutions. Micro Solutions are compact revision packs for quick study.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+    <section class="referral-offer referral-offer--compact" id="referral-offer" style="margin-top: 4rem; max-width:1200px; margin-left:auto; margin-right:auto;">
+      <div class="referral-offer__badge">Special Offer</div>
+      <h2>Share our website with 3 people and get all materials at special price</h2>
+      <p>Tap share to send our website link with the prefilled message, then enter the referral offer on WhatsApp to claim special pricing.</p>
+
+      <div class="referral-offer__about" aria-label="About Referral Offer">
+        <h3>How it works</h3>
+        <ul>
+          <li>Share our website with 3 people or groups.</li>
+          <li>Use the share button to send the prefilled WhatsApp message.</li>
+          <li>After sharing, tap <strong>Enter in Referral Offer</strong> to message us on WhatsApp.</li>
+          <li>Our team will guide you with the special price offer.</li>
+        </ul>
+      </div>
+
+      <div class="referral-offer__actions">
+        <button type="button" class="btn btn-primary referral-share-btn" id="referral-share-btn" onclick="referralSystem.openSharePrompt()">
+          <span class="referral-btn-icon" aria-hidden="true">📲</span>
+          <span>Share on WhatsApp</span>
+        </button>
+        <button type="button" class="btn referral-claim-btn referral-cta-hidden" id="referral-claim-btn" onclick="referralSystem.claimDiscount()">
+          <span class="referral-btn-icon" aria-hidden="true">🎁</span>
+          <span>Enter in Referral Offer</span>
+        </button>
+      </div>
+    </section>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>SPPU Solutions</h3>
+        <p>Your trusted partner for engineering excellence. Premium study materials crafted for success.</p>
+        <div class="social-links">
+          <a href="https://chat.whatsapp.com/JlQQuKTWQao6PzNnJD1CUq?mode=gi_t" target="_blank" class="social-link whatsapp">
+            <span>💬</span> WhatsApp Group
+          </a>
+          <a href="https://chat.whatsapp.com/JlQQuKTWQao6PzNnJD1CUq?mode=gi_t" target="_blank" class="social-link support">
+            <span>📞</span> Support
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="offers.html">Special Offers</a></li>
+          <li><a href="#library">Subject Library</a></li>
+          <li><a href="https://chat.whatsapp.com/JlQQuKTWQao6PzNnJD1CUq?mode=gi_t" target="_blank">Contact Us</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="#features">Study Materials</a></li>
+          <li><a href="#testimonials">Student Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="https://chat.whatsapp.com/JlQQuKTWQao6PzNnJD1CUq?mode=gi_t" target="_blank">Custom Bundles</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h4>Contact Info</h4>
+        <p>📧 support@sppusolutions.com</p>
+        <p> Pune, Maharashtra</p>
+        <p>🕒 Mon-Sat: 9AM-9PM</p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 SPPU Solutions. All rights reserved. | Made with ❤️ for engineering students</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Chat Button -->
+  <button id="whatsapp-chat-btn" class="whatsapp-chat-btn" title="Chat with us on WhatsApp" onclick="app.startWhatsAppChat()">
+    <span class="whatsapp-icon">💬</span>
+    <span class="whatsapp-text">Chat with us</span>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
